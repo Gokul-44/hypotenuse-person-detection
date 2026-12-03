@@ -1,0 +1,3 @@
+Frame 1: 21
+Total: 21
+Highest-count frame: 1
