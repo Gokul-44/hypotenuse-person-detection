@@ -36,7 +36,7 @@ Highest-count frame: 2
 
 ## 2. Setup
 
-Tested with Python 3.14.3 on Windows 11, CPU only.
+Tested on Windows 11, CPU only, with Python 3.14.3 and 3.15.0 (a fresh clone on 3.15.0 reproduced `outputs/predictions.json` and `outputs/annotated_0.50.jpg` byte for byte).
 
 ```
 python -m venv .venv
