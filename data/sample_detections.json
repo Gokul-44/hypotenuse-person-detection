@@ -1,0 +1,18 @@
+[
+  {
+    "frame": 1,
+    "detections": [
+      {"label": "person", "confidence": 0.92},
+      {"label": "car", "confidence": 0.88},
+      {"label": "person", "confidence": 0.41}
+    ]
+  },
+  {
+    "frame": 2,
+    "detections": [
+      {"label": "person", "confidence": 0.77},
+      {"label": "person", "confidence": 0.50}
+    ]
+  },
+  {"frame": 3, "detections": []}
+]
